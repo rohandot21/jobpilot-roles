@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-12T05:13:41+00:00",
- "count": 63,
+ "generatedAt": "2026-12-12T14:01:52+00:00",
+ "count": 80,
  "roles": [
   {
    "id": "cfe0980af780",
@@ -1265,6 +1265,338 @@
     }
    ],
    "description": "**- Kannada Mandatory**\n\n**About the Role**\n\nThe Real Estate Lawyer will provide end-to-end legal support for the company’s land acquisition, development, leasing, and property transactions in Bengaluru and other project locations. The role requires strong expertise in title due diligence, transaction documentation, real estate regulatory compliance, and management of property-related disputes. Similar in-house roles in Bengaluru commonly focus on real estate transactions, title diligence, land agreements, and RERA matters.\n\n**Key Responsibilities**\n\n* Conduct comprehensive legal due diligence on land parcels, existing structures, and development projects; identify title defects, encumbrances, litigation risks, zoning issues, and approvals gaps.\n* Issue title search reports, title opinions, and risk-mitigation recommendations for acquisitions, financing, and project launches.\n* Advise bu",
+   "status": "coming"
+  },
+  {
+   "id": "da3a849402c6",
+   "company": "ITC Infotech",
+   "role": "Legal Advisor",
+   "location": "Bengaluru",
+   "posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4499109725",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4499109725",
+   "source": "linkedin",
+   "ukPathway": "Low",
+   "ukReasons": [
+    "Mainly India-focused general role"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "15109b77a408",
+   "company": "WapHire",
+   "role": "Legal Counsel - Commercial Contracts",
+   "location": "Bengaluru",
+   "posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4500839076",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4500839076",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "596ca895226f",
+   "company": "Accenture in India",
+   "role": "Procurement Practice Specialist",
+   "location": "Bengaluru",
+   "posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501314006",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4501314006",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts",
+    "International employer"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "cc8d09920984",
+   "company": "Accenture in India",
+   "role": "Procurement Practice Specialist",
+   "location": "Gurugram",
+   "posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4501302744",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4501302744",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts",
+    "International employer"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "07af27f9729a",
+   "company": "WapHire",
+   "role": "Legal Counsel",
+   "location": "Bengaluru",
+   "posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4500821534",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4500821534",
+   "source": "linkedin",
+   "ukPathway": "Low",
+   "ukReasons": [
+    "Mainly India-focused general role"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "c6f18ba33072",
+   "company": "Kshetry & Co.",
+   "role": "Contract Drafting Specialist",
+   "location": "New Delhi (On-site)",
+   "posted": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499314589",
+   "workType": "On-site",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4499314589",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "5617f3b11da1",
+   "company": "Sarvam",
+   "role": "Legal Counsel - Commercial Contracts",
+   "location": "Bengaluru (On-site)",
+   "posted": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499365832",
+   "workType": "On-site",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4499365832",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "5c92db030d8c",
+   "company": "Nishta Legal",
+   "role": "Legal Associate (General Corporate, IP & Data Privacy, and Real Estate)",
+   "location": "Bengaluru South (On-site)",
+   "posted": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4500656801",
+   "workType": "On-site",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4500656801",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: data protection"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "a05591dfa841",
+   "company": "Amazon",
+   "role": "Associate Corporate Counsel, Amazon MGM Studios",
+   "location": "Mumbai Metropolitan Region",
+   "posted": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4497821069",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4497821069",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "International employer"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "f8a480ee8ac8",
+   "company": "Bending Spoons",
+   "role": "Legal counsel, intellectual property, London",
+   "location": "United Kingdom (Remote)",
+   "posted": "2026-12-11",
+   "url": "https://www.linkedin.com/jobs/view/4499602326",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4499602326",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: intellectual property"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "b2bf0c881f56",
+   "company": "IBM",
+   "role": "Attorney",
+   "location": "Bengaluru (Hybrid)",
+   "posted": "2026-12-12",
+   "url": "https://www.linkedin.com/jobs/view/4498731458",
+   "workType": "Hybrid",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4498731458",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "International employer"
+   ],
+   "salary": [],
+   "description": "",
+   "status": "coming"
+  },
+  {
+   "id": "922237605668",
+   "company": "Pactum Luxjuris & Associates",
+   "role": "Junior Associate at Pactum Luxjuris & Associates [4-5 Vacancies]: Apply Now!",
+   "posted": "2026-12-12",
+   "url": "https://lawbhoomi.com/legal-associate-at-pactum-luxjuris-associates/",
+   "workType": "unknown",
+   "applyUrl": "https://lawbhoomi.com/legal-associate-at-pactum-luxjuris-associates/",
+   "applyEmail": "pactumluxjuris@gmail.com",
+   "source": "lawbhoomi",
+   "ukPathway": "Low",
+   "ukReasons": [
+    "Court or litigation role, which transfers less to UK in-house and firm jobs"
+   ],
+   "salary": [],
+   "experience": "Freshers welcome",
+   "description": "Pactum Luxjuris & Associates invites applications for 4-5 positions of Legal Junior Associate at its Ghaziabad office, with opportunities for fresh graduates and experienced legal professionals.\nContents\nhide\n1.\nAbout Pactum Luxjuris & Associates\n2.\nAbout the Job\n3.\nEligibility\n4.\nResponsibilities\n5.\nAdditional Benefits\n6.\nNumber of Vacancies\n7.\nJoining Date\n8.\nLocation\n9.\nImportant Dates\n10.\nApplication Procedure\nAbout Pactum Luxjuris & Associates\nPactum Luxjuris & Associates is a full-service law firm offering comprehensive legal solutions across major practice areas. The firm aims to uphold high standards of legal excellence, ethical integrity and client satisfaction.\nAdd LawBhoomi as your preferred source on Google.\nAdd Now →\nAbout the Job\nPactum Luxjuris & Associates is inviting applications for the position of Legal Junior Associate as part of its expanding legal team.\nPosition:\nLe",
+   "status": "coming"
+  },
+  {
+   "id": "109a740b6b52",
+   "company": "VMH & Associates",
+   "role": "Legal Job Opportunity for Legal Associate at VMH & Associates, Mumbai",
+   "location": "Mumbai",
+   "posted": "2026-12-12",
+   "url": "https://lawtimesjournal.in/legal-job-opportunity-for-legal-associate-at-vmh-associates-mumbai/",
+   "workType": "unknown",
+   "applyUrl": "https://lawtimesjournal.in/legal-job-opportunity-for-legal-associate-at-vmh-associates-mumbai/",
+   "applyEmail": "hr@vmhassociates.com",
+   "source": "law times journal",
+   "ukPathway": "Low",
+   "ukReasons": [
+    "Skills in UK demand: intellectual property",
+    "Court or litigation role, which transfers less to UK in-house and firm jobs"
+   ],
+   "salary": [],
+   "experience": "1–4 yrs",
+   "description": "🏢\nCompany:\nVMH & Associates\n📍\nLocation:\nMumbai\n💰\nStipend/Salary:\nAs Per Industry standard\nAbout the Job :\nVMH & Associates is inviting applications for the position of Associate – Litigation. The selected candidate will work closely with senior partners on a diverse range of contentious matters involving civil, commercial, and intellectual property litigation.\nEligibility\n:\n✅ LLB / BA LLB from a recognised university, enrolled with the Bar Council of Maharashtra & Goa\n✅ 1–4 years of post-qualification experience (PQE) in active litigation practice\n✅ Strong drafting skills and solid command of procedural law (CPC, Evidence Act)\n✅ Exposure to IP laws (Trade Marks Act, Copyright Act, Patents Act) is a plus\n✅ Experience appearing before the Bombay High Court and/or City Civil Court is a plus\n✅ Sharp analytical thinking, attention to detail, and ability to work under pressure\n✅ Professional, ",
+   "status": "coming"
+  },
+  {
+   "id": "d0cd62dc7301",
+   "company": "Joby Mathew & Associates",
+   "role": "Legal Job Opportunity for Legal Associate at Joby Mathew & Associates, Mumbai",
+   "location": "Mumbai",
+   "posted": "2026-12-12",
+   "url": "https://lawtimesjournal.in/legal-job-opportunity-for-legal-associate-at-joby-mathew-associates-mumbai/",
+   "workType": "unknown",
+   "applyUrl": "https://lawtimesjournal.in/legal-job-opportunity-for-legal-associate-at-joby-mathew-associates-mumbai/",
+   "applyEmail": "joby@advocatejoby.com",
+   "source": "law times journal",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation"
+   ],
+   "salary": [],
+   "experience": "1+ yrs",
+   "description": "🏢\nCompany:\nJoby Mathew & Associates\n📍\nLocation:\nMumbai\n💰\nStipend/Salary:\nAs Per Industry standard\nAbout the Job :\nJoby Mathew & Associates is looking for an Associate to join its team in Mumbai in Jan 2027. The role will involve work relating to securities law, including appeals before the Securities Appellate Tribunal (SAT), proceedings before the Securities and Exchange Board of India (SEBI) and stock exchanges, regulatory advice, and some transaction work.\nEligibility\n:\n– Advocates with one to three years of post-qualification experience. Internships alone will not be enough for this role.\n– Experience of securities litigation or regulatory advisory work, whether at a firm, a chambers, an exchange or intermediary.\n– People who draft carefully, keep to deadlines and take ownership of a matter from the first instruction to the filing.\nResponsibility :\n* The selected candidate will work ",
+   "status": "coming"
+  },
+  {
+   "id": "702dce2d834f",
+   "company": "Directorate of Enforcement",
+   "role": "Directorate of Enforcement invites applications for the  post of Assistant Legal Adviser on deputation basis.    Name of the Post:  Assistant Legal Adviser     No. of Post:  09 (Nine)    Essential Qualification and Experience    Officers under the  central Government or State Government or Union Territories or recognised  Universities or recognised research institutions or Public Sector Undertakings  or Statutory or Autonomous Organisation holding analogous post on regular basis  in the parent...",
+   "location": "New Delhi",
+   "posted": "2026-12-12",
+   "url": "https://www.livelaw.in/job-updates/assistant-legal-adviser-vacancy-at-directorate-of-enforcement-562307",
+   "workType": "unknown",
+   "applyUrl": "https://www.livelaw.in/job-updates/assistant-legal-adviser-vacancy-at-directorate-of-enforcement-562307",
+   "source": "livelaw",
+   "ukPathway": "Low",
+   "ukReasons": [
+    "Mainly India-focused general role"
+   ],
+   "salary": [],
+   "experience": "1+ yrs",
+   "description": "Assistant Legal Adviser Vacancy At Directorate Of Enforcement\nManav Malhotra\n12 Dec 2026 4:41 PM IST\nShare this\nListen to this Article\nDirectorate of Enforcement invites applications for the  post of Assistant Legal Adviser on deputation basis.\nName of the Post:\nAssistant Legal Adviser\nNo. of Post:\n09 (Nine)\nEssential Qualification and Experience\nOfficers under the  central Government or State Government or Union Territories or recognised  Universities or recognised research institutions or Public Sector Undertakings  or Statutory or Autonomous Organisation holding analogous post on regular basis  in the parent cadre or department; or (ii) with five years' service in the  grade rendered after appointment thereto on a regular basis in level 10 (Rs. 56100-177500)  in the pay matrix or equivalent in the parent cadre or Department; and\nDegree in law from  a recognised University or institute",
+   "status": "coming"
+  },
+  {
+   "id": "7f23f518b3e2",
+   "company": "Soul Communications Pvt Ltd",
+   "role": "Legal Associate",
+   "location": "DL, India",
+   "posted": "2026-12-12",
+   "url": "https://in.indeed.com/viewjob?jk=a1382b6aadeeeff5",
+   "workType": "unknown",
+   "applyUrl": "https://in.indeed.com/viewjob?jk=a1382b6aadeeeff5",
+   "source": "indeed",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation, commercial contracts"
+   ],
+   "salary": [
+    {
+     "text": "Pay: ₹20,000.00 - ₹40,000.00 per month",
+     "from": "advert"
+    }
+   ],
+   "experience": "1–3 yrs",
+   "description": "**Soul Communications Private Limited** (Soulpay) is an Authorized Business Correspondent (BC) for multiple partners, including FINO Payment Bank and Airtel Payment Bank, approved under RBI BC guidelines for Mobikwik for BBPS and CMS, and Fingpay (a brand under Tapits Technologies Private Limited) for AEPS, among others. Since our inception in April 2021, we have been advancing technology and building a B2B distribution network to serve India's financial services sector.\n\nOperating on a B2B model, we work with over 40,000+ neighborhood retail stores across India, equipping them with tools to provide assisted financial and digital services to their communities. As a fintech company, Soulpay is dedicated to empowering the migrant population and other underserved segments of the Indian economy, offering a range of services including money transfer, Aadhaar-enabled payments, bill payments, r",
+   "status": "coming"
+  },
+  {
+   "id": "ac762ce6abae",
+   "company": "SAS Chartered Accountants",
+   "role": "Global E-Invoicing Regulatory Analyst",
+   "location": "Remote, India",
+   "posted": "2026-12-12",
+   "url": "https://in.indeed.com/viewjob?jk=77b507ac513892b4",
+   "workType": "Remote",
+   "applyUrl": "https://in.indeed.com/viewjob?jk=77b507ac513892b4",
+   "source": "indeed",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation",
+    "UK or European work mentioned (europe, european)"
+   ],
+   "salary": [
+    {
+     "text": "Job Title: Global E-Invoicing Regulatory AnalystLocation: India – RemoteEmployment Type: Full-timeMonthly Salary: ₹31,500Vacancies: 1",
+     "from": "advert"
+    },
+    {
+     "text": "Pay: From ₹32,000.00 per month",
+     "from": "advert"
+    }
+   ],
+   "experience": "1–3 yrs",
+   "description": "Job Title: Global E-Invoicing Regulatory AnalystLocation: India – RemoteEmployment Type: Full-timeMonthly Salary: ₹31,500Vacancies: 1\n\nJob Overview\n\nWe are seeking a detail-oriented Global E-Invoicing Regulatory Analyst to research, analyze, document, and monitor electronic invoicing regulations, digital tax reporting requirements, and service provider accreditation requirements across international markets.\n\nKey Responsibilities\n\n* Research global electronic invoicing regulations and government mandates.\n* Monitor regulatory developments across Europe, Asia, the Middle East, Africa, and other international markets.\n* Analyze Peppol Authority Specific Requirements (PASR).\n* Identify licensing, accreditation, certification, and registration requirements in each jurisdiction.\n* Determine whether foreign service providers can operate directly or require local legal entities.\n* Research data",
    "status": "coming"
   }
  ]
