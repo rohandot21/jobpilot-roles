@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T15:31:00+00:00",
- "count": 206,
+ "generatedAt": "2026-12-16T03:34:15+00:00",
+ "count": 217,
  "roles": [
   {
    "id": "cfe0980af780",
@@ -4017,29 +4017,6 @@
    "status": "coming"
   },
   {
-   "id": "46d6db0449f3",
-   "company": "Crossing Hurdles",
-   "role": "Paralegal | $60/hr Remote",
-   "location": "India",
-   "posted": "2026-12-15",
-   "url": "https://www.linkedin.com/jobs/view/4494334132",
-   "workType": "Remote",
-   "applyUrl": "https://www.linkedin.com/jobs/view/4494334132",
-   "source": "linkedin",
-   "ukPathway": "Medium",
-   "ukReasons": [
-    "Skills in UK demand: data protection"
-   ],
-   "salary": [
-    {
-     "text": "Pay shown on LinkedIn: $31.00/hr - $60.00/hr",
-     "from": "LinkedIn"
-    }
-   ],
-   "description": "Position:\nData Privacy Analyst\nType:\nContract\nCompensation:\n$31 - $60/hour\nLocation:\nRemote\nCommitment:\n10 40 hours/week\nRole Responsibilities\nConduct spot-checks of transformed datasets to ensure proper PII redaction\nPerform detailed document reviews to uphold data privacy standards\nAssess datasets for missed sensitive information and provide feedback\nDocument and report discrepancies using provided tools and templates\nAnalyze data privacy compliance within transformed datasets\nCollaborate with team members on privacy-related tasks and reviews\nMaintain accuracy in handling sensitive information under pressure\nRequirements\nStrong understanding of Personal Identifiable Information (PII)\nDetail-oriented and attentive to data privacy regulations\nProven experience with document review and quality assurance\nFamiliarity with eDiscovery and compliance processes\nBackground in legal document revi",
-   "status": "coming"
-  },
-  {
    "id": "28d2901dd23b",
    "company": "Claidroid",
    "role": "Data Governance Analyst",
@@ -4057,6 +4034,230 @@
    "salary": [],
    "experience": "1–2 yrs",
    "description": "Data Governance Analyst | Databricks Unity Catalog | Data Security | Data Quality\nClaidroid Technologies Pvt. Ltd. — Pune / Thiruvananthapuram, India\nExperience:\n3–5 Years\nRelevant Databricks Unity Catalog Experience:\n1–2 Years\nLocation:\nPune / Trivandrum\nApplications:\nOpen to professionals across India\nGovern with Precision. Enable Trusted Data. Empower Enterprise Analytics.\nClaidroid Technologies is looking for an accomplished\nData Governance Analyst\nwith hands-on expertise in Databricks Unity Catalog to join our growing Enterprise Data Architecture and Data Engineering practice.\nWe are seeking professionals with a strong combination of data governance, data security, metadata management, data quality and access control capabilities.\nThe position involves taking ownership of day-to-day governance of enterprise data assets within Databricks Unity Catalog, ensuring that data is secure, w",
+   "status": "coming"
+  },
+  {
+   "id": "2e2b32ff27ed",
+   "company": "Crewlia",
+   "role": "Intellectual Property Law Expert (Remote)",
+   "location": "India",
+   "posted": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503021344",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4503021344",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: intellectual property"
+   ],
+   "salary": [],
+   "description": "Role: Intellectual Property Law Expert\nLocation: Remote\nType: Part-time contractor assignment\nOverview\nWe are looking for United States intellectual property law practitioners to evaluate legal reasoning in detailed hypotheticals. You will apply professional judgment and structured rubrics to test issue spotting, doctrinal accuracy, and the quality of written analysis.\nRole Responsibilities\nReview AI analyses of United States intellectual property law scenarios.\nScore issue spotting, legal accuracy, application, and conclusions.\nIdentify reasoning gaps and provide precise corrective annotations.\nCalibrate evaluation standards with researchers and project managers.\nRequirements\nA J.D. from an accredited United States law school and active or inactive bar admission.\nProfessional United States legal practice in intellectual property law.\nStrong reasoning across patents, trademarks, copyrigh",
+   "status": "coming"
+  },
+  {
+   "id": "68b14f246e99",
+   "company": "Crewlia",
+   "role": "Contract Review Expert (Remote)",
+   "location": "India",
+   "posted": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503028166",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4503028166",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [],
+   "description": "Role: Contract Review Expert\nLocation: Remote (eligible applicants in supported countries)\nType: Contract for future projects\nOverview\nUse your commercial contracts experience to review AI-generated analyses, redlines, and negotiation notes. Qualified applicants may be contacted when matching projects open.\nRole Responsibilities\nWrite realistic review scenarios, issue lists, clause revisions, and negotiation examples.\nEvaluate how model output handles liability, indemnity, termination, warranties, payment terms, and intellectual property.\nCheck definitions, exhibits, and business terms for conflicts or omissions, and review confidentiality and data protection clauses.\nExplain risks and proposed edits in language non-legal stakeholders can follow.\nRequirements\nJD, LLB, or equivalent legal qualification, or a paralegal or contracts background with substantial contract review experience.\nPr",
+   "status": "coming"
+  },
+  {
+   "id": "dfc804c4db6d",
+   "company": "Michael Page",
+   "role": "Legal || 10+ || Law Firm + Inhouse || Pharma/Med || Bangalore",
+   "location": "Bengaluru East, Karnataka, India",
+   "posted": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501496739",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4501496739",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [],
+   "description": "Only candididates with 10+ years to apply\nOnly candidates with a mix of law firm + in house experience to apply\nAbout Our Client\nThe organisation is an MNC organisation based in Bangalore.\nJob Description\nHandle legal matters linked to business operations and commercial activities.\nReview, draft and manage legal documents and agreements.\nGuide internal teams on legal questions and practical next steps.\nWork with external legal advisers when specialist input is needed.\nMaintain clear records of contracts, legal documents and ongoing matters.\nIdentify legal issues early and help teams address them in a timely way.\nSupport discussions and negotiations for business agreements.\nKeep legal documentation accurate, organised and easy to access.\nThe Successful Applicant\nWe're Looking For Someone Who Has\nExperience handling legal work in a business setting.\nConfidence drafting and reviewing contra",
+   "status": "coming"
+  },
+  {
+   "id": "1ed2c80ddbef",
+   "company": "Citi",
+   "role": "Young Apprentice - Legal",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501855256",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4501855256",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation",
+    "International employer"
+   ],
+   "salary": [],
+   "description": "Responsibilities:\nAssist in range of corporate secretarial duties, few of them are highlighted as below:\nAssist in statutory compliance for Citi subsidiaries related to Companies Act, 2013, RBI Regulations and SEBI LODR;\nTo comply with the requirement related to issuance of debentures and regulatory filings;\nManage board/committee meetings, prepare meeting materials and taking minutes at meetings;\nTrack legal / regulatory changes and update the team if applicable to any of the Citi entity;\nMaintaining Secretarial database, statutory registers and other documents relating to secretarial work; Citi internal compliances viz., Tracking country / regional approval for Directors, Power of Attorney, regulatory updates on website, other Citi internal updates like MCA, ATLAS, CLEMS etc.\nQualifications:\nGraduate + CS (Company Secretary)\n------------------------------------------------------\nJob Fa",
+   "status": "coming"
+  },
+  {
+   "id": "9d400dc092ee",
+   "company": "Russell Investments",
+   "role": "Global Compliance Monitoring Officer",
+   "location": "Mumbai Metropolitan Region",
+   "posted": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501805261",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4501805261",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation",
+    "UK or European work mentioned (london, emea)"
+   ],
+   "salary": [],
+   "description": "Reporting To:\nSenior Manager, Compliance\nShift:\nEMEA (1:30 pm - 10:30 pm IST) (India)\nAbout Russell Investments, Mumbai:\nRussell Investments is a leading outsourced financial partner and global investment solutions firm providing a wide range of investment capabilities to institutional investors, financial intermediaries, and individual investors around the world. Building on an 90-year legacy of continuous innovation to deliver exceptional value to clients, Russell Investments works every day to improve the financial security of its clients. The firm is “Top 12 Ranked Consultant (2009-2024)” in P&I survey 2024 with $1,013 billion in assets under advisement (as of June 30, 2026) and $417.5 billion in assets under management (as of June 30, 2026) for clients in 30 countries. Headquartered in Seattle, Washington in the United States, Russell Investments has offices around the world, includ",
+   "status": "coming"
+  },
+  {
+   "id": "2fe1db7b012e",
+   "company": "Iron Mountain",
+   "role": "Governance Analyst",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4502720160",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4502720160",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: data protection, compliance and regulation"
+   ],
+   "salary": [],
+   "description": "IND | Bangalore | Level 10, CITRINE Block, WTC-4, Bagmane World Technology Center\nFull time\nJ0109946\nAt Iron Mountain we know that work, when done well, makes a positive impact for our customers, our employees, and our planet. That’s why we need smart, committed people to join us. Whether you’re looking to start your career or make a change, talk to us and see how you can elevate the power of your work at Iron Mountain.\nWe provide expert, sustainable solutions in records and information management, digital transformation services, data centers, asset lifecycle management, and fine art storage, handling, and logistics. We proudly partner every day with our 225,000 customers around the world to preserve their invaluable artifacts, extract more from their inventory, and protect their data privacy in innovative and socially responsible ways.\nAre you curious about being part of our growth sto",
+   "status": "coming"
+  },
+  {
+   "id": "fe74d89d5b9f",
+   "company": "Quantiphi",
+   "role": "Compliance Executive",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4500709753",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4500709753",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation"
+   ],
+   "salary": [],
+   "experience": "1–2 yrs",
+   "description": "We are seeking a detail oriented and proactive Compliance Executive for IT & Facilities to support organizational compliance, audit readiness, vendor governance, and facilities compliance operations. The role will work closely with Information Security, Delivery Assurance & Governance (DAG), IT, Facilities, Legal, HR, and external stakeholders to ensure adherence to regulatory, contractual, and organizational compliance requirements.\nThe ideal candidate should possess strong coordination skills, documentation management expertise, and hands on experience in compliance frameworks, audit support, vendor assessments, and facilities governance.\nKey Responsibilities\nIT & Compliance Operations\nConduct IT induction sessions for full-time employees, consultants, campus hires, and leadership teams.\nSupport internal and external audits including:\nISO 27001:2022\nISO 9001:2015\nSOC 2 Type II\nHIPAA\nHI",
+   "status": "coming"
+  },
+  {
+   "id": "4cf174615a35",
+   "company": "Crewlia",
+   "role": "Compliance and Regulatory Expert (Remote)",
+   "location": "India",
+   "posted": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503015572",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4503015572",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation"
+   ],
+   "salary": [],
+   "description": "Role: Compliance and Regulatory Expert\nLocation: Remote (eligible applicants in supported countries)\nType: Contract for future projects\nOverview\nUse your regulatory experience to review AI-generated compliance analyses and create materials that show how requirements become controls in practice. Qualified applicants may be contacted when relevant assignments open.\nRole Responsibilities\nBuild reference examples such as policies, control descriptions, monitoring plans, risk assessments, and regulatory summaries.\nCheck whether proposed controls address the relevant requirements and can be monitored and tested.\nEvaluate how responses document issues, track remediation, and handle third-party risk.\nFlag unsupported interpretations and missing assumptions, and explain how to make conclusions more defensible.\nRequirements\nBachelor s degree or higher in business, law, finance, risk, compliance, p",
+   "status": "coming"
+  },
+  {
+   "id": "2ded76553c73",
+   "company": "Standard Chartered India",
+   "role": "GEO, Governance Effectiveness Analyst",
+   "location": "Bengaluru East, Karnataka, India",
+   "posted": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4501805799",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4501805799",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation",
+    "International employer"
+   ],
+   "salary": [],
+   "description": "Job Summary\nThe Governance Effectiveness Analyst supports the delivery of effective committee governance and governance improvement initiatives across the organization. Working closely with governance leads, business stakeholders, and risk partners, the analyst will assist in enhancing governance practices, improving committee effectiveness, and promoting adherence to governance frameworks, policies, and standards.\nThis role provides an opportunity to develop expertise in committee governance, stakeholder management, risk governance, and governance consulting while supporting strategic governance initiatives and continuous improvement activities.\nKey Responsibilities\nCommittee Governance Support\nSupport the planning, coordination, and governance activities of committees, forums, and working groups.\nAssist in reviewing governance processes, committee structures, and governance documentati",
+   "status": "coming"
+  },
+  {
+   "id": "1431c3e86596",
+   "company": "Crewlia",
+   "role": "Paralegal (Remote)",
+   "location": "India",
+   "posted": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4503014632",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4503014632",
+   "source": "linkedin",
+   "ukPathway": "Low",
+   "ukReasons": [
+    "Mainly India-focused general role"
+   ],
+   "salary": [],
+   "description": "Role: Paralegal Expert\nLocation: Remote (eligible applicants in supported countries)\nType: Contract for future projects\nOverview\nReview AI-generated legal support work or create reference examples drawn from paralegal practice. Qualified applicants may be contacted when suitable projects open.\nRole Responsibilities\nDevelop prompts and examples for intake, document drafting, legal research, and matter organization.\nReview summaries of statutes, regulations, and cases for accuracy and clarity.\nCheck litigation or transactional work for missing facts, inconsistent documents, formatting problems, and procedural gaps.\nFlag confidentiality risks and explain how to correct ambiguous language or unsupported conclusions.\nRequirements\nAssociate s degree, bachelor s degree, or higher in paralegal studies, legal studies, or a related field.\nProfessional experience as a paralegal or legal assistant i",
+   "status": "coming"
+  },
+  {
+   "id": "ec1f6dc2f252",
+   "company": "EY",
+   "role": "Risk Analytics - AI Governance - Staff",
+   "location": "Hyderabad, Telangana, India",
+   "posted": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4492888659",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4492888659",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: data protection, compliance and regulation, technology and AI",
+    "International employer"
+   ],
+   "salary": [],
+   "experience": "1–3 yrs",
+   "description": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all.\nRisk Consulting – AI Governance - Staff\nAt EY, we’re all in to shape your future with confidence.\nWe’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go.\nJoin EY and help to build a better working world.\nAbout Global Delivery Services\nGlobal Delivery Services refers to EY's worldwide network of service delivery centers. The GDS team plays an important role in EY’s strategy by ensuring effective support to EY’s growth agenda.\nOur journey started in 2002 with approximately ",
+   "status": "coming"
+  },
+  {
+   "id": "c28dabde2f5b",
+   "company": "EY",
+   "role": "Risk Analytics - AI Governance - Staff",
+   "location": "Pune City, Maharashtra, India",
+   "posted": "2026-12-15",
+   "url": "https://www.linkedin.com/jobs/view/4492881865",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4492881865",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: data protection, compliance and regulation, technology and AI",
+    "International employer"
+   ],
+   "salary": [],
+   "experience": "1–3 yrs",
+   "description": "At EY, you’ll have the chance to build a career as unique as you are, with the global scale, support, inclusive culture and technology to become the best version of you. And we’re counting on your unique voice and perspective to help EY become even better, too. Join us and build an exceptional experience for yourself, and a better working world for all.\nRisk Consulting – AI Governance - Staff\nAt EY, we’re all in to shape your future with confidence.\nWe’ll help you succeed in a globally connected powerhouse of diverse teams and take your career wherever you want it to go.\nJoin EY and help to build a better working world.\nAbout Global Delivery Services\nGlobal Delivery Services refers to EY's worldwide network of service delivery centers. The GDS team plays an important role in EY’s strategy by ensuring effective support to EY’s growth agenda.\nOur journey started in 2002 with approximately ",
    "status": "coming"
   }
  ]
