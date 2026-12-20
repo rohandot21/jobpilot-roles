@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T15:25:31+00:00",
- "count": 345,
+ "generatedAt": "2026-12-20T03:29:48+00:00",
+ "count": 351,
  "roles": [
   {
    "id": "cfe0980af780",
@@ -6829,6 +6829,118 @@
    ],
    "salary": [],
    "description": "Introduction\nAt IBM Corporate Headquarters (CHQ) and Other Functions, diverse teams such as marketing, finance, legal, operations, HR, and more work together to keep IBM moving forward. These functions play a vital role in solving complex challenges, supporting our clients' success, and creating collaborative environments for IBMers worldwide. Working in CHQ and Other Functions means contributing your expertise to a global network that values teamwork, problem-solving, and innovation. You'll have opportunities to grow your career while helping IBM operate with excellence and scale its impact across industries. With a culture that emphasizes learning, inclusivity, and career development, IBM offers the platform to apply your skills where they matter most. At the heart of our business.\nYour Role And Responsibilities\nAs a Lawyer: Generalist, you will utilize your professional legal training",
+   "status": "coming"
+  },
+  {
+   "id": "bdecd045a91f",
+   "company": "https://drone-port.in/",
+   "role": "Compliance Officer",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted": "2026-12-20",
+   "url": "https://www.linkedin.com/jobs/view/4503393408",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4503393408",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation"
+   ],
+   "salary": [],
+   "description": "The role\nFlying agricultural drones commercially is a regulated activity, and a lapsed certificate grounds real work. You keep the registers for airframe registration, pilot certification and insurance, you run the privacy obligations we owe every farmer, and you keep the audit files in a state where an inspector could open them tomorrow.\nKey responsibilities\nMaintain the registers for airframe registration, pilot certification and insurance validity\nOwn regulatory filings and airspace permissions\nKeep the compliance calendar ahead of every expiry rather than behind it\nRun data-protection operations: consent records, handling procedures and periodic review\nAudit stations and Parks, document findings and follow the remediation through\nKeep audit files organised so an external auditor can navigate them in one sitting\nRaise emerging regulatory risk early, with a recommendation attached\nElig",
+   "status": "coming"
+  },
+  {
+   "id": "1f183d827888",
+   "company": "Greenway Health",
+   "role": "AI Architect",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-19",
+   "url": "https://www.linkedin.com/jobs/view/4480326844",
+   "workType": "Hybrid",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4480326844",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation, commercial contracts, technology and AI"
+   ],
+   "salary": [],
+   "description": "The AI Architect designs, governs, and delivers production-grade AI capabilities, including LLM integration, retrieval-augmented generation (RAG), and agentic workflows, as part of secure, scalable, and maintainable healthcare products. The role is weighted toward AI/GenAI architecture and core system architecture: distributed systems, microservices, APIs, data, cloud infrastructure, security, and operations. The AI Architect translates product goals, customer commitments, and engineering constraints into architecture that works end to end, from user experience and service boundaries through data pipelines, model and retrieval layers, integrations, deployment, and runtime monitoring.\nThis is not a prompt-engineering or agent-building role in isolation. Prompts, models, and agents are components of a larger system, and this role is accountable for everything around them: service decomposi",
+   "status": "coming"
+  },
+  {
+   "id": "064e4efb9f25",
+   "company": "Infosys",
+   "role": "Gen AI Architect",
+   "location": "Bengaluru East, Karnataka, India",
+   "posted": "2026-12-19",
+   "url": "https://www.linkedin.com/jobs/view/4503388431",
+   "workType": "Hybrid",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4503388431",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation",
+    "International employer"
+   ],
+   "salary": [],
+   "description": "Technology->AI-Agentic AI->Agent Engineering,Technology->AI-Data science->PYTHON - AI-Data Science,Technology->Enterprise Application – Business AI Platform (BAIP)->SAP MCP Server/LangGraph/LangChain/Knowledge Graph,Technology->Microsoft platform Technologies->LangChain, LangGraph\nKey Responsibilities Enterprise Agentic AI Architecture Design and implement enterprise-scale Agentic AI platforms capable of autonomous reasoning, planning, task execution, and orchestration. Architect multi-agent ecosystems using LangGraph, LangChain, CrewAI, AutoGen, Semantic Kernel, and similar frameworks. Define AI platform blueprints supporting agent collaboration, workflow automation, and enterprise integrations. Establish reusable architectural patterns for AI products across business domains. Multi-Agent Systems & Orchestration Design complex multi-agent workflows involving planning agents, execution a",
+   "status": "coming"
+  },
+  {
+   "id": "ec30a405552f",
+   "company": "JPMorganChase",
+   "role": "Regulatory Reporting Analyst",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-12-19",
+   "url": "https://www.linkedin.com/jobs/view/4504362444",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4504362444",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation, commercial contracts",
+    "International employer"
+   ],
+   "salary": [],
+   "description": "Job Description\nMake your mark shaping regulatory reporting outcomes across Asia Pacific banking operations, with meaningful exposure, growth, and mobility opportunities.\nAs a Regulatory Reporting Analyst in the Asia Banking Operations team, you deliver the agenda across the Asia banking operations regulatory landscape. As a Regulatory Reporting Analyst in the Asia Banking Operations team, you document transactional regulatory compliance requirements across Asia Pacific and strengthen the control framework to minimize risk. As a Regulatory Reporting Analyst in the Asia Banking Operations team, you manage regulatory change delivery and partner with local and regional stakeholders to ensure reports are accurate, complete, and timely.\nJob Responsibilities\nDrive the agenda across the Asia banking operations regulatory landscape.\nDocument transactional regulatory compliance requirements acros",
+   "status": "coming"
+  },
+  {
+   "id": "c1c7b4f73b88",
+   "company": "YES BANK",
+   "role": "Compliance Officer Governance",
+   "location": "Mumbai Metropolitan Region",
+   "posted": "2026-12-19",
+   "url": "https://www.linkedin.com/jobs/view/4495891418",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4495891418",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation"
+   ],
+   "salary": [],
+   "description": "Position\nCompliance Governance\nApproximate age bracket\n24-35 years\nReporting to\nCompliance Lead Governance\nObjective\nThe role holder is responsible for driving the Risk & Compliance Culture, assist in conducting the Apex Management Committee Meeting (AMCOM), manage the Central Policy Repository for the Bank, prepare agenda notes and Compliance Risk assessment scorecard for placement to Board Committee\nThe incumbent would also be primarily responsible for conduct of activities related to Compliance Governance function.\nResponsibilities\nCore Responsibilities:\nDriving the Risk and Compliance culture in the Bank\nü Drive the risk and compliance culture in the Bank which includes preparation of the quarterly Compliance Risk assessment scorecard for the Bank & IBU\nü Analyze the data pertaining to Compliance Risk Scorecard & share presentation with Risk Committee’s\nü Preparation of agenda note m",
+   "status": "coming"
+  },
+  {
+   "id": "443c75c99cef",
+   "company": "EY",
+   "role": "Associate Consultant-Forensics-National-ASU-Forensics-Investigations & Compliance-Chennai",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted": "2026-12-18",
+   "url": "https://www.linkedin.com/jobs/view/4469007125",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4469007125",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation",
+    "International employer"
+   ],
+   "salary": [],
+   "experience": "0–1 yrs",
+   "description": "Requisition Id: 1746561\nAs a global leader in assurance, tax, transaction and advisory services, we hire and develop the most passionate people in their field to help build a better working world. This starts with a culture that believes in giving you the training, opportunities and creative freedom. At EY, we don't just focus on who you are now, but who you can become. We believe that it’s your career and ‘It’s yours to build’ which means potential here is limitless and we'll provide you with motivating and fulfilling experiences throughout your career to help you on the path to becoming your best professional self.\nThe opportunity\n: Associate Consultant-National-Forensics-ASU - Forensics - Investigations & Compliance - Chennai\nNational :\nNational comprises of sector agnostic teams working across industries for a well rounded experience.\nASU - Forensics - Investigations & Compliance :\nS",
    "status": "coming"
   }
  ]
