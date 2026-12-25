@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T15:41:12+00:00",
- "count": 497,
+ "generatedAt": "2026-12-25T03:41:40+00:00",
+ "count": 504,
  "roles": [
   {
    "id": "cfe0980af780",
@@ -9851,6 +9851,146 @@
     }
    ],
    "description": "Ethos has rebranded to Begun\nAbout This Opportunity\nWe're working with a leading foundational AI lab to find experienced data protection officers who can help train their latest language model on professional document, spreadsheet, and slide deck tasks.\nWe're looking for data protection officers with 5+ years in data privacy, data protection, or regulatory compliance functions to create, evaluate, and refine AI-generated documents, spreadsheets, and slide decks across core workflows: data protection impact assessments, records of processing activities, gdpr/ccpa gap assessments, privacy notices, vendor data-processing agreements, and breach notification protocols.\nCompensation:\n$90/hour\nCommitment:\nFlexible, 5-20 hours per week (or more if desired)\nLocation:\nFully remote, work on your own schedule\nStart date:\nASAP\nQualifications\n5+ years in data privacy or regulatory compliance, with dir",
+   "status": "coming"
+  },
+  {
+   "id": "173b95852bee",
+   "company": "Crewlia",
+   "role": "Lawyer",
+   "location": "India",
+   "posted": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4506320879",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4506320879",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [
+    {
+     "text": "Compensation: $90 130 USD/hour;",
+     "from": "advert"
+    }
+   ],
+   "description": "Role: Lawyer\nLocation: Remote\nType: Contractor; part-time, flexible schedule\nOverview\nApply in-house technology-law expertise to AI contract-review workflows. You will assess and improve AI reasoning on legal risk, contract language, drafting, negotiation, and redlining. Compensation: $90 130 USD/hour; minimum commitment is 5 hours per week.\nRole Responsibilities\nPerform simulated contract negotiations and redlining exercises.\nReview AI responses to contract scenarios and provide expert feedback.\nCreate objective evaluation criteria for AI contract-review tasks.\nRequirements\nLaw degree or equivalent recognized legal qualification.\nActive licence or admission in good standing in your jurisdiction.\nIn-house legal experience in technology transactions, including MSAs, NDAs, or DPAs, plus professional English.\nApplication Process\nApplication details are provided on the project platform.\nAppl",
+   "status": "coming"
+  },
+  {
+   "id": "ed69dae9452a",
+   "company": "Begun",
+   "role": "Expert Opportunity - Contract Negotiator ($100/hr, up to $2,000/week)",
+   "location": "India",
+   "posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4455140432",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4455140432",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [
+    {
+     "text": "We now pay out more than $1M/day to experts globally.",
+     "from": "advert"
+    }
+   ],
+   "description": "Ethos has rebranded to Begun\nAbout This Opportunity\nWe're working with a leading foundational AI lab to find experienced contract negotiators who can help train their latest language model on professional document, spreadsheet, and slide deck tasks.\nWe're looking for contract negotiators with 4+ years reviewing and negotiating commercial agreements to create, evaluate, and refine AI-generated documents, spreadsheets, and slide decks across core workflows: commercial contract redlines, due-diligence issue lists and memos, clause-risk analyses, NDA and vendor-agreement review, negotiation position summaries, and obligation and renewal trackers.\nCompensation:\n$100/hour\nCommitment:\nFlexible, 5-20 hours per week (or more if desired)\nLocation:\nFully remote, work on your own schedule\nStart date:\nASAP\nQualifications\n4+ years as a transactional attorney or contracts manager reviewing commercial a",
+   "status": "coming"
+  },
+  {
+   "id": "93e3ac1f5cb7",
+   "company": "Crewlia",
+   "role": "Derivatives Counsel",
+   "location": "India",
+   "posted": "2026-12-25",
+   "url": "https://www.linkedin.com/jobs/view/4506334308",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4506334308",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [],
+   "description": "Role: Derivatives Counsel\nLocation: Remote\nType: Contractor (part-time)\nOverview\nApply derivatives-documentation expertise to help train and evaluate AI systems used in legal work. This role focuses on contract redlining workflows and how models identify risk and interpret derivatives documentation.\nRole Responsibilities\nPerform simulated negotiations and redlining exercises for ISDA Master Agreements.\nReview AI responses to derivatives-contract scenarios and provide expert feedback.\nCreate objective evaluation frameworks and grading criteria for derivatives-documentation tasks.\nCollaborate with product and research teams to refine data, guidance, and contract-review practices.\nRequirements\nProfessional experience drafting, reviewing, negotiating, and redlining ISDA Master Agreements, derivatives documentation, and other commercial agreements.\nDeep familiarity with events of default, ter",
+   "status": "coming"
+  },
+  {
+   "id": "79bc4653f38f",
+   "company": "Joblet-AI",
+   "role": "Hindi Linguistic Expert",
+   "location": "India",
+   "posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4503898982",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4503898982",
+   "source": "linkedin",
+   "ukPathway": "Low",
+   "ukReasons": [
+    "Mainly India-focused general role"
+   ],
+   "salary": [],
+   "description": "Job Title :\nHindi Linguistic Expert\nLocation:\nIndia (Remote)\nEmployment Type:\nContract\nAbout the Role\nWe are hiring for one of our clients. We are looking for experienced Hindi Linguistic Experts to support an AI research project focused on evaluating and improving large language model (LLM) performance in Hindi.\nIn this role, you will assess AI-generated Hindi content, refine linguistic data, and provide detailed feedback to improve the accuracy, fluency, grammatical quality, and contextual relevance of AI-generated responses.\nKey Responsibilities\nEvaluate the quality, accuracy, and fluency of AI-generated Hindi text across various use cases, including translation, summarization, dialogue, and grammar correction.\nEdit, refine, and rewrite Hindi content to ensure grammatical accuracy, natural expression, and appropriate cultural context.\nAnnotate Hindi text for grammatical, syntactic, se",
+   "status": "coming"
+  },
+  {
+   "id": "fdf8b894fe17",
+   "company": "Nium",
+   "role": "Consultant - Compliance Quality Assurance",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4482064365",
+   "workType": "Hybrid",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4482064365",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: data protection, compliance and regulation",
+    "International or cross-border work"
+   ],
+   "salary": [],
+   "description": "Nium, the Leader in Real-Time Global Payments\nNium, the leading global infrastructure for real-time cross-border payments, was founded on the mission to deliver the global payments infrastructure of tomorrow, today. With the onset of the global economy, its payments infrastructure is shaping how banks, fintechs, and businesses everywhere collect, convert, and disburse funds instantly across borders. Its payout network supports 100 currencies and spans 190+ countries, 100 of which in real-time. Funds can be disbursed to accounts, wallets, and cards and collected locally in 40 markets. Nium's growing card issuance business is already available in 34 countries. Nium holds regulatory licenses and authorizations in more than 40 countries, enabling seamless onboarding, rapid integration, and compliance – independent of geography. The company is co-headquartered in San Francisco and Singapore.\n",
+   "status": "coming"
+  },
+  {
+   "id": "6e3cff2da553",
+   "company": "American Express",
+   "role": "Analyst Data Governance & Management",
+   "location": "Gurugram, Haryana, India",
+   "posted": "2026-12-23",
+   "url": "https://www.linkedin.com/jobs/view/4504653301",
+   "workType": "Hybrid",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4504653301",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation",
+    "International employer"
+   ],
+   "salary": [],
+   "experience": "0–3 yrs",
+   "description": "Business Overview\nJOB DESCRIPTION\nCredit and Fraud Risk (CFR) team helps drive profitable business growth by reducing the risk of fraud and maintaining industry lowest credit loss rates. It utilizes an array of tools and ever-evolving technology to detect and combat fraud, minimize the disruption of good spending, and provide a world-class customer experience. The team leads efforts that leverage data and digital advancements to improve risk management, enable commerce and drive innovation.A single decision can have many outcomes. And when that decision affects millions of card members and merchants, it needs to be the right one. That is where our Product teams come in. Product teams are the backbone of all financial services operations at American Express—it impacts every aspect of the company. As a part of this team, you will work with the industry’s best talent to create smart and inn",
+   "status": "coming"
+  },
+  {
+   "id": "ef1061a2a546",
+   "company": "TECEZE",
+   "role": "Governance Associate (Fresher)",
+   "location": "Chennai, Tamil Nadu, India",
+   "posted": "2026-12-24",
+   "url": "https://www.linkedin.com/jobs/view/4504974480",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4504974480",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation"
+   ],
+   "salary": [],
+   "experience": "0–1 yrs",
+   "description": "Job Description: Governance Associate (Fresher)\nCompany:\nTeceze\nDepartment:\nGovernance\nExperience:\n0–1 year\nLocation:\nChennai\nReports to:\nGovernance Head\nAbout the role\nWe are looking for enthusiastic, detail-oriented graduates to join the Governance team at Teceze. You will help track performance, process adherence and pending actions across all departments, including HR, FSO, Service Delivery, Procurement, Finance and Compliance, across regions.\nKey responsibilities\nCollect and validate daily and weekly updates from all departments\nMonitor adherence to SOPs, internal controls and agreed timelines\nTrack department measures, such as:\nHR: hiring, onboarding and attendance\nFSO and Service Delivery: ticket ageing, SLAs and escalations\nProcurement: purchase requests, orders and vendor follow-ups\nFinance: AP, AR and bank reconciliation reviews\nCompliance: audit observations and due dates\nPrep",
    "status": "coming"
   }
  ]
