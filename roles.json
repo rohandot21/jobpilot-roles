@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T03:46:30+00:00",
- "count": 674,
+ "generatedAt": "2027-01-01T15:42:18+00:00",
+ "count": 678,
  "roles": [
   {
    "id": "cfe0980af780",
@@ -13361,6 +13361,85 @@
    ],
    "salary": [],
    "description": "Role: Legal Expert (Intellectual Property)\nLocation: Remote\nType: Contract\nOverview\nWe are looking for US intellectual-property lawyers to help analyze and annotate complex legal material for AI systems. You will apply IP expertise to documents, disputes, and legal rationale. AI training experience is not necessary.\nRole Responsibilities\nAnnotate patent, trademark, copyright, licensing, and trade-secret documents.\nReview IP litigation materials and summarize relevant outcomes.\nIdentify and label key legal concepts under project guidelines.\nDraft explanations of legal rationale and distinctions.\nProvide feedback to improve annotation quality.\nRequirements\nActive US bar admission with intellectual-property practice experience.\nProfessional expertise in patent, trademark, copyright, licensing, or trade-secret work.\nStrong legal-document and case-law analysis skills.\nMeticulous legal writing",
+   "status": "coming"
+  },
+  {
+   "id": "89c4856e4d0c",
+   "company": "Somaiya Vidyavihar",
+   "role": "Legal Associate",
+   "location": "Mumbai, Maharashtra, India",
+   "posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4506006146",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4506006146",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation, commercial contracts"
+   ],
+   "salary": [],
+   "description": "Position:\nLegal Associate\nCompany:\nRIIDL\nRequisite Qualification\n: LL.B (BA LL.B / BBA LL.B / LL.B) from a recognised university; company secretary or corporate law specialisation preferred\nRequisite Experience\n: 1-3 years in corporate/commercial law, startup legal advisory, or venture capital/PE legal practice\nOther specific required Skills for the Role\n: Drafting & review of SHA, CCD/CCPS/SAFE agreements, term sheets and MOUs; MCA/ROC company law and compliance knowledge; SEBI AIF framework familiarity; contract negotiation; legal research; attention to detail and documentation discipline\nJD:\nDraft, review, and negotiate\ninvestment and legal documentation term sheets, SHAs, CCD/CCPS agreements, SAFE notes, and convertible instruments\nSupport cap table\nand deal closing processes, ensuring legal accuracy and compliance across investment instruments\nConduct legal due diligence\non portfoli",
+   "status": "coming"
+  },
+  {
+   "id": "282b0396321f",
+   "company": "Rightium.org",
+   "role": "IP Forensics & Litigation Intelligence Counsel",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4505795477",
+   "workType": "Hybrid",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4505795477",
+   "source": "linkedin",
+   "ukPathway": "Low",
+   "ukReasons": [
+    "Skills in UK demand: intellectual property",
+    "UK or European work mentioned (eu)",
+    "Court or litigation role, which transfers less to UK in-house and firm jobs"
+   ],
+   "salary": [],
+   "description": "Job Title: IP Forensics & Litigation Intelligence Counsel\nCompany: RightiumLex Forensics\nLocation: Remote / Hybrid (Bengaluru, India)\nEmployment Type: Full-time / Contract\nAbout RightiumLex Forensics\nRightiumLex Forensics (rightium.org) operates as a cross-border IP intelligence and forensic analytics desk supporting boutique IP law firms and corporate counsel across the US, EU, and UAE. As AI reshapes how technologies are built, copied, and enforced, defending intellectual property requires more than conventional LPO workflows. We dissect claims, infringement patterns, and prior-art conflicts through an unconventional, forensic lens.\nThe Role\nWe are seeking an IP Forensics & Litigation Intelligence Counsel to lead complex, multi-jurisdictional analytical engagements. Rather than routine docketing or basic keyword searching, this role sits squarely at the intersection of forensic claim d",
+   "status": "coming"
+  },
+  {
+   "id": "5176f06cf06c",
+   "company": "Malai IP Services",
+   "role": "Corporate Lawyer",
+   "location": "Gurugram, Haryana, India",
+   "posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4506795357",
+   "workType": "On-site",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4506795357",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation, commercial contracts, intellectual property"
+   ],
+   "salary": [],
+   "description": "Company Description\nMalai IP Services is a specialized firm focused on comprehensive patent services for inventors, startups, and established businesses. Founded in 2024, the firm has grown into a trusted partner for patent protection and strategy across diverse industries, including technology, biotech, and consumer products. Its multidisciplinary team of patent attorneys, technical experts, and consultants works closely with clients to safeguard innovations and support business growth. Malai IP Services is known for its personalized approach, attention to detail, and strong track record of securing robust patent protections. The firm emphasizes integrity, innovation, and client-focused solutions that maximize the value of intellectual property portfolios.\nRole Description\nThe Corporate Lawyer will provide legal support on a wide range of corporate and commercial matters, including cont",
+   "status": "coming"
+  },
+  {
+   "id": "a7ea807ea235",
+   "company": "Alignerr",
+   "role": "AI Red Team Tester",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4507549854",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4507549854",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [
+    {
+     "text": "Pay shown on LinkedIn: $15.00/hr - $75.00/hr",
+     "from": "LinkedIn"
+    }
+   ],
+   "description": "About The Role\nIf you've ever looked at a system and immediately started thinking about how to break it — this role was made for you. We're looking for security-minded professionals to stress-test AI systems, expose their weaknesses, and help build the next generation of safe, reliable AI.\nThis is a fully remote, flexible contract role where your findings directly shape how AI behaves in the real world.\nOrganization: Alignerr\nType: Hourly Contract\nLocation: Remote\nCommitment: 10–40 hours/week\nWhat You'll Do\nDesign and execute red-teaming exercises to uncover security weaknesses in AI systems\nCraft adversarial prompts and edge-case scenarios to probe model guardrails and safety filters\nEvaluate AI outputs for unsafe behavior, bias, and policy violations\nDocument vulnerabilities, exploits, and unexpected behaviors in clear, structured reports\nCollaborate with engineering teams to recommend",
    "status": "coming"
   }
  ]
