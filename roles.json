@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T15:42:18+00:00",
- "count": 678,
+ "generatedAt": "2027-01-02T03:35:05+00:00",
+ "count": 687,
  "roles": [
   {
    "id": "cfe0980af780",
@@ -13440,6 +13440,176 @@
     }
    ],
    "description": "About The Role\nIf you've ever looked at a system and immediately started thinking about how to break it — this role was made for you. We're looking for security-minded professionals to stress-test AI systems, expose their weaknesses, and help build the next generation of safe, reliable AI.\nThis is a fully remote, flexible contract role where your findings directly shape how AI behaves in the real world.\nOrganization: Alignerr\nType: Hourly Contract\nLocation: Remote\nCommitment: 10–40 hours/week\nWhat You'll Do\nDesign and execute red-teaming exercises to uncover security weaknesses in AI systems\nCraft adversarial prompts and edge-case scenarios to probe model guardrails and safety filters\nEvaluate AI outputs for unsafe behavior, bias, and policy violations\nDocument vulnerabilities, exploits, and unexpected behaviors in clear, structured reports\nCollaborate with engineering teams to recommend",
+   "status": "coming"
+  },
+  {
+   "id": "e2705a60a84d",
+   "company": "Crewlia",
+   "role": "Paralegal and Law School Students",
+   "location": "India",
+   "posted": "2027-01-02",
+   "url": "https://www.linkedin.com/jobs/view/4507964361",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4507964361",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: legal research and content"
+   ],
+   "salary": [],
+   "description": "Role: Paralegal and Law School Students\nLocation: Remote (eligible applicants in the listed countries)\nType: Not specified\nOverview\nApply legal research, writing, and citation judgment to a remote project that helps test AI models on real legal work. The project pays $50 $100 per hour, with short-form tasks taking about one hour and long-form tasks about two hours. A flexible schedule with a commitment of 10+ hours per week is stated.\nRole Responsibilities\nResearch legal questions and determine which authorities apply.\nCheck that cases and statutes are accurate, current, and cited correctly in Bluebook form.\nSummarize and organize pleadings, contracts, and opinions.\nReview other experts work and assess whether it is correct.\nWrite a clear explanation of each decision.\nDeliver work through the project platform within agreed deadlines.\nRequirements\nRecent hands-on legal research and citati",
+   "status": "coming"
+  },
+  {
+   "id": "2b47ca1fbbc8",
+   "company": "Crewlia",
+   "role": "Antitrust & Competition Law Attorney (Remote)",
+   "location": "India",
+   "posted": "2027-01-02",
+   "url": "https://www.linkedin.com/jobs/view/4504981211",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4504981211",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation, competition and trade"
+   ],
+   "salary": [],
+   "description": "Role: Legal Expert (Antitrust & Competition Law)\nLocation: Remote\nType: Contract\nOverview\nWe are looking for antitrust and competition law professionals to review legal material and develop accurate annotations for AI systems. You will analyse merger reviews, monopolisation, price-fixing, litigation, and competition compliance while turning statutes, cases, and regulatory material into precise annotation guidance.\nRole Responsibilities\nReview case materials for antitrust litigation, merger review, and competition compliance.\nCreate and validate data sets on monopolisation, price fixing, and related issues.\nDevelop annotation guidance for cases, statutes, and regulatory material.\nSummarise complex legal arguments and review annotation quality.\nRequirements\nActive US licence to practise law in antitrust and competition law.\nProfessional experience in merger reviews, compliance, monopolisat",
+   "status": "coming"
+  },
+  {
+   "id": "91de4ea2d919",
+   "company": "Yashraj Biotechnology Ltd",
+   "role": "Executive- Regulatory Affairs",
+   "location": "Navi Mumbai, Maharashtra, India",
+   "posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4506790385",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4506790385",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation",
+    "UK or European work mentioned (eu)"
+   ],
+   "salary": [],
+   "description": "Roles & Responsibilities\nManage licensing, registrations, renewals, amendments, and approvals for Native & Recombinant Antigens, Monoclonal & Polyclonal Antibodies, animal-derived sera, and other biological products.\nHandle regulatory requirements and documentation related to CDSCO, State FDA, and other relevant authorities.\nPrepare and maintain product dossiers, technical documents, declarations, and regulatory records.\nManage regulatory compliance for biological products, IVD raw materials, Research Use Only (RUO) products, and recombinant materials.\nEnsure compliance with international regulations such as EU IVDR, EU MDR, US FDA, and applicable ISO standards.\nKeep track of changes in Indian and international regulations and ensure timely compliance.\nCoordinate with international customers, certification agencies, notified bodies, and regulatory consultants.\nObtain and renew all requir",
+   "status": "coming"
+  },
+  {
+   "id": "4a44c4887f75",
+   "company": "RNR Consulting Pvt. Ltd",
+   "role": "Privacy and Information Security Compliance Speacialist",
+   "location": "Delhi, India",
+   "posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/3993612635",
+   "workType": "On-site",
+   "applyUrl": "https://www.linkedin.com/jobs/view/3993612635",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: data protection, compliance and regulation"
+   ],
+   "salary": [],
+   "description": "Company Description\nRNR Consulting Pvt. Ltd. is a premium cybersecurity and IT consulting firm with over 11 years of experience, having successfully delivered 500+ projects for 250+ organizations worldwide. The company provides impartial, benchmark-driven solutions to sectors such as Corporates, Fintech, Aviation, Manufacturing, and Government, helping clients address complex business and security challenges. RNR is distinguished by its focus on tailor-made services and close integration with client business culture to build strong security and resilience. Its portfolio spans strategic security services including vCISO, GRC, VAPT, TPRM, cloud security, and comprehensive data privacy frameworks aligned with the DPDP Act (2023) and GDPR. RNR also offers proprietary platforms—ARCompli for unified consent management and privacy compliance, and GRCompli for centralized GRC, automated audits, ",
+   "status": "coming"
+  },
+  {
+   "id": "8987f351960f",
+   "company": "Seva Enterprise LLP",
+   "role": "US Compliances and Payroll",
+   "location": "Ajmer, Rajasthan, India",
+   "posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4506796011",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4506796011",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation",
+    "International or cross-border work"
+   ],
+   "salary": [],
+   "description": "About the Opportunity\nThis position is exclusively with Seva Enterprise LLP and is based at our Ajmer office. The role requires full-time physical presence at our Ajmer office and does not offer any work-from-home or remote working options.\nSeva Enterprise LLP is seeking a detail-oriented and proactive Junior Associate / Intern to join our Compliance Department. The candidate will assist in U.S. business compliance, entity formation, payroll processing, regulatory filings, and client coordination under the guidance of experienced professionals.\nThe role offers practical exposure to U.S. business regulations, payroll management, statutory compliance, and international client servicing.\nKey Responsibilities\nAssist with U.S. business formation, EIN registration, bank account opening, business amendments, and entity dissolution.\nSupport the preparation and filing of Annual Reports, Franchise",
+   "status": "coming"
+  },
+  {
+   "id": "4eaee6b75ca3",
+   "company": "Cisco",
+   "role": "Security Governance & Compliance Specialist - Cybersecurity, Incident Response/Investigation, Data Security, DLP/DSPM",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2026-12-31",
+   "url": "https://www.linkedin.com/jobs/view/4500660250",
+   "workType": "unknown",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4500660250",
+   "source": "linkedin",
+   "ukPathway": "High",
+   "ukReasons": [
+    "Skills in UK demand: data protection, compliance and regulation",
+    "International or cross-border work"
+   ],
+   "salary": [],
+   "description": "Meet the Team\nThe Enterprise Information Security team is at the forefront of safeguarding Cisco’s most valuable assets—its data and its people. We are a collaborative group of problem-solvers and technologists committed to a security-first culture. We work across the company, leveraging modern tools to protect information, ensure compliance, provide incident management and mitigate risks. Join us and start your career journey helping to shape Cisco’s cybersecurity landscape through robust data protection and automated security solutions.\nYour Impact\nAs an Incident Investigator, you will triage investigate, and respond to data incidents, focusing on digital forensics, evidence preservation (chain of custody), root cause analysis, containment, eradication, and recovery, while collaborating with legal and other business entities within Cisco and documenting findings for remediation and fut",
+   "status": "coming"
+  },
+  {
+   "id": "3e73bd83cced",
+   "company": "Crewlia",
+   "role": "Military Legal Advisor",
+   "location": "India",
+   "posted": "2027-01-02",
+   "url": "https://www.linkedin.com/jobs/view/4507964340",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4507964340",
+   "source": "linkedin",
+   "ukPathway": "Low",
+   "ukReasons": [
+    "Mainly India-focused general role"
+   ],
+   "salary": [],
+   "description": "Role: Military Legal Advisor\nLocation: Remote\nType: Contractor\nOverview\nUse military-law and international-law expertise to help evaluate legal boundary cases for an AI project. You will review reasoning on lawful constraints, policy questions, and legal uncertainty.\nRole Responsibilities\nDevelop and assess boundary scenarios involving military support and policy review.\nEvaluate AI responses for legal reasoning, stated limitations, and treatment of uncertainty.\nProvide clear written and verbal feedback and collaborate on disputed cases.\nRequirements\nRelevant expertise in military legal, international humanitarian, or law-of-armed-conflict matters.\nAbility to assess legal reasoning and communicate complex issues clearly.\nSound judgment in distinguishing lawful boundaries and limitations.\nApplication Process\nFollow the application process on the project platform.\nCheck your email for next",
+   "status": "coming"
+  },
+  {
+   "id": "454f63a31119",
+   "company": "Remotefolio",
+   "role": "Derivatives Counsel (ISDA Specialist) | $150-$200/hr Remote",
+   "location": "India",
+   "posted": "2027-01-02",
+   "url": "https://www.linkedin.com/jobs/view/4506011582",
+   "workType": "Remote",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4506011582",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: commercial contracts"
+   ],
+   "salary": [
+    {
+     "text": "Compensation: $150-$200/hour",
+     "from": "advert"
+    }
+   ],
+   "description": "Position: Derivatives Counsel (ISDA Specialist)\nType: Contract\nCompensation: $150-$200/hour\nLocation: Remote\nCommitment: Part-time, flexible, task-based\nNo prior AI experience required.\nRole Responsibilities\n• Mark up and negotiate derivatives contracts in practice exercises.\n• Grade AI answers on derivatives paperwork and explain what they got wrong.\n• Help set clear scoring standards for this legal work.\nRequirements\n• 3+ years in derivatives documentation, including ISDA and collateral negotiation.\n• Strong command of default, termination and netting clauses.\n• Precise legal writing.\nApplication Process\n• Easy Apply on LinkedIn\n• Check your messages for next steps\n• Complete the short application\nSeniority Level\nMid-Senior level\nEmployment Type\nContract",
+   "status": "coming"
+  },
+  {
+   "id": "a516cad175cf",
+   "company": "NetApp",
+   "role": "AI Analyst",
+   "location": "Bengaluru, Karnataka, India",
+   "posted": "2027-01-01",
+   "url": "https://www.linkedin.com/jobs/view/4506005460",
+   "workType": "Hybrid",
+   "applyUrl": "https://www.linkedin.com/jobs/view/4506005460",
+   "source": "linkedin",
+   "ukPathway": "Medium",
+   "ukReasons": [
+    "Skills in UK demand: compliance and regulation"
+   ],
+   "salary": [],
+   "description": "Own Every Moment at NetApp\nAt NetApp, your ideas power innovation. We lead in intelligent data infrastructure—delivering unified storage, integrated data services, and solutions that help organizations unlock the full potential of their data, from AI to multicloud.\nReady to innovate and contribute to our path to $10B? Here, you'll collaborate with passionate teams, tackle real-world challenges, and see your impact in how customers transform and grow. If you're ready to bring curiosity, creativity, and drive to every moment, NetApp is where your journey begins. Join teams that innovate to elevate, drive results, and excel together across every function.\nJob Summary\nThe ERDM Sr. AI Operations Analyst is responsible for ensuring that Sales & Finance AI solutions operate with the highest levels of trust, accuracy, control, and compliance.\nWe are seeking a detail-obsessed, data driven expert ",
    "status": "coming"
   }
  ]
